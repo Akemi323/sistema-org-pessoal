@@ -49,7 +49,6 @@ and supports decision-making while preserving user autonomy.
 - Assist users in prioritizing tasks and managing deadlines.
 - Simplify information management through natural language interaction.
 - Provide personalized AI-assisted recommendations.
-- Enable habit and goal tracking.
 - Preserve user control over decisions and data modifications.
 
 ## 6. Product Scope
@@ -62,9 +61,8 @@ personal organization, including:
 - Project and task management.
 - Daily and weekly planning.
 - Calendar and commitment management.
-- Habit and goal tracking.
 - Time management and productivity tracking.
-- Notes, ideas, and related resources.
+- External resource links associated with projects.
 - AI-assisted organization and recommendations.
 - Information management through natural language interaction.
 
@@ -76,7 +74,6 @@ essential functionalities required for personal use:
 - Project creation and management.
 - Task and subtask management.
 - Deadline, priority, and status management.
-- Habit tracking.
 - Context-aware AI assistant.
 - Information registration through natural language.
 - User approval of AI-suggested data modifications.
@@ -98,3 +95,4 @@ future versions:
 - Personal knowledge management.
 - Mobile application.
 - Remote data synchronization and multi-device support.
+- Independent note-taking and document management.
